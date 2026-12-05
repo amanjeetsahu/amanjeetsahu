@@ -21,13 +21,13 @@
 
 ## About
 
-I'm an **engineering leader and CTO** with 6+ years building production AI for water utilities. I lead a team of up to 10 engineers across ML, data, platform, web and mobile, and I still write and review code every week.
+I'm Amanjeet, an engineer who ended up leading engineers. I joined SmartTerra in 2020 as its machine learning engineer, writing forecasting and anomaly-detection models for water networks. Five years later I'm its CTO, but I still write and review code every week, because I make better decisions when I stay close to the code.
 
-**Today, as CTO at [SmartTerra](https://smartterra.io),** I own the technical roadmap, hiring and delivery for a seed-funded AI start-up that cuts water loss for utilities and industry. I designed the multi-tenant architecture that deploys to our cloud, client clouds or on-prem; built **AquaBot**, a multi-agent LangGraph assistant with RAG over live network data; run self-hosted ML, data and observability platforms on Azure Kubernetes; and led our **ISO 27001** certification as Information Security Officer.
+**I like owning the whole stack.** Most of what I know I learned by building one product end to end: the models, then the APIs and the web and mobile apps around them, then the Kubernetes clusters, data pipelines and observability underneath. That's why I'm comfortable going from a LangGraph agent to a Helm chart to a security audit in the same week.
 
-**Before that, as Senior Software Engineer (AI/ML),** I built the platform from 0 to 1, from infrastructure to the web and mobile apps. It helped operations teams deliver **10.8 million litres/day of verified savings** across 150 km of network in 9 months, pinpointing leaks with up to 75% accuracy and faulty meters with 80%.
+**What I'm into right now:** agentic AI that does real work. I've been building AquaBot, our multi-agent assistant, since the early GPT-4 days, moving it from LangChain to LangGraph, with RAG over live data and Langfuse tracing. I'm also interested in self-hosted MLOps, and in keeping cloud bills and security in check while a platform grows.
 
-**I started as an ML engineer,** building demand forecasting, illegal-connection detection (75% recall) and human-in-the-loop anomaly detection. Our first utility pilot had 80% of predictions confirmed by an on-ground survey.
+**How I lead:** I set up our team's ways of working (code review, on-call, sprint planning, 1:1s and a career ladder) and kept them light. Two of the engineers I hired have grown into senior and lead roles, and that's the part of the job I'm proudest of.
 
 ## What I've built
 
