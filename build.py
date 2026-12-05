@@ -22,9 +22,8 @@ THEMES = {
 # ---------------------------------------------------------------- content
 NAME = "Amanjeet Sahu"
 ROLE = "CTO · Engineering Leader · AI Platforms"
-TAGLINE = ("I build production AI that cuts water loss for cities: a multi-tenant platform, "
-           "agentic assistants and the ML, data and cloud infrastructure underneath, "
-           "now live in 12 cities across 4 countries.")
+TAGLINE = ("I lead engineering teams and build production AI end to end: LLM agents, "
+           "ML platforms, data pipelines and the cloud infrastructure underneath.")
 PLACE = "Bengaluru, India · SmartTerra"
 
 LINKS = [  # (label, icon, url)
@@ -33,10 +32,10 @@ LINKS = [  # (label, icon, url)
 ]
 
 HIGHLIGHTS = [  # (big, small)
-    ("12 cities", "across India, Singapore, the Philippines, Indonesia"),
-    ("10.8M L/day", "verified water savings in 9 months"),
-    ("10 engineers", "led across ML, data, platform, web and mobile"),
-    ("ISO 27001", "certification led as security officer"),
+    ("6+ years", "shipping production AI, from ML engineer to CTO"),
+    ("0 → 1", "built a platform end to end: infra, ML, apps"),
+    ("5+ hires", "engineers hired; 2 promoted to senior and lead"),
+    ("~30%", "cloud spend cut with autoscaling"),
 ]
 
 CARDS = [  # (slug, title, tag, body)
@@ -138,13 +137,13 @@ def network(c, x0, y0, w, h):
 
 # ---------------------------------------------------------------- assets
 def banner(c):
-    w, h = 880, 300
-    body = [frame(w, h, c), f'<g clip-path="url(#clip)">{network(c, 590, 18, 300, 290)}</g>']
+    w, h = 880, 252
+    body = [frame(w, h, c)]
     body.append(t(44, 64, PLACE.upper(), 12, c["accent"], 700, extra=' letter-spacing="1.5"'))
     body.append(t(44, 118, NAME, 46, c["text"], 700))
     body.append(t(44, 152, ROLE, 18, c["muted"], 600))
     body.append(f'<rect x="44" y="172" width="56" height="4" rx="2" fill="{c["accent"]}"/>')
-    for i, line in enumerate(wrap(TAGLINE, 500, 16)):
+    for i, line in enumerate(wrap(TAGLINE, 900, 16)):
         body.append(t(44, 210 + i * 25, line, 16, c["text"]))
     return svg(w, h, f"{NAME}, {ROLE}. {TAGLINE}", "".join(body))
 

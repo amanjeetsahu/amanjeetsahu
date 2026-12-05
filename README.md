@@ -2,7 +2,7 @@
 <a href="https://www.linkedin.com/in/amanjeetsahu">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Amanjeet Sahu, CTO, engineering leader and AI platforms builder at SmartTerra. I build production AI that cuts water loss for cities, now live in 12 cities across 4 countries.">
+    <img src="assets/banner-light.svg" width="100%" alt="Amanjeet Sahu, CTO, engineering leader and AI platforms builder. I lead engineering teams and build production AI end to end: LLM agents, ML platforms, data pipelines and the cloud infrastructure underneath.">
   </picture>
 </a>
 </p>
@@ -15,7 +15,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
-  <img src="assets/highlights-light.svg" width="100%" alt="Highlights: live in 12 cities across India, Singapore, the Philippines and Indonesia. 10.8 million litres a day of verified water savings over 150 km of network in 9 months. Led up to 10 engineers across ML, data, platform, web and mobile. Led ISO 27001 certification.">
+  <img src="assets/highlights-light.svg" width="100%" alt="Highlights: 6+ years shipping production AI, from ML engineer to CTO. Built a platform from 0 to 1, end to end. Hired 5+ engineers and promoted 2 to senior and lead. Cut cloud spend by about 30% with autoscaling.">
 </picture>
 </p>
 
