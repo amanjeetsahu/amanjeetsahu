@@ -34,7 +34,7 @@ LINKS = [  # (label, icon, url)
 HIGHLIGHTS = [  # (big, small)
     ("6+ years", "shipping production AI, from ML engineer to CTO"),
     ("0 → 1", "built a platform end to end: infra, ML, apps"),
-    ("5+ hires", "engineers hired; 2 promoted to senior and lead"),
+    ("ISO 27001", "led certification as Information Security Officer"),
     ("~30%", "cloud spend cut with autoscaling"),
 ]
 
