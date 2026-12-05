@@ -14,8 +14,8 @@
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
-  <img src="assets/highlights-light.svg" width="100%" alt="Highlights: 6+ years shipping production AI, from ML engineer to CTO. Built a platform from 0 to 1, end to end. Led ISO 27001 certification as Information Security Officer. Cut cloud spend by about 30% with autoscaling.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="100%" alt="Highlights: 6+ years shipping production AI, from ML engineer to CTO. Built a platform from 0 to 1, end to end. Led ISO 27001 certification as Information Security Officer. Cut cloud spend by about 30% with autoscaling.">
 </picture>
 </p>
 

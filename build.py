@@ -231,7 +231,7 @@ def main():
     for mode, c in THEMES.items():
         files = {
             "banner": banner(c),
-            "highlights": highlights(c),
+            "stats": highlights(c),
             "experience": experience(c),
             "toolbox": toolbox(c),
         }
