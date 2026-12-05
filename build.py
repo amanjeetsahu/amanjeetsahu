@@ -137,14 +137,17 @@ def network(c, x0, y0, w, h):
 
 # ---------------------------------------------------------------- assets
 def banner(c):
-    w, h = 880, 252
+    pad = 44  # equal visual padding on top, left and bottom
+    lines = wrap(TAGLINE, 900, 16)
+    last = 201 + (len(lines) - 1) * 25
+    w, h = 880, last + 4 + pad
     body = [frame(w, h, c)]
-    body.append(t(44, 64, PLACE.upper(), 12, c["accent"], 700, extra=' letter-spacing="1.5"'))
-    body.append(t(44, 118, NAME, 46, c["text"], 700))
-    body.append(t(44, 152, ROLE, 18, c["muted"], 600))
-    body.append(f'<rect x="44" y="172" width="56" height="4" rx="2" fill="{c["accent"]}"/>')
-    for i, line in enumerate(wrap(TAGLINE, 900, 16)):
-        body.append(t(44, 210 + i * 25, line, 16, c["text"]))
+    body.append(t(pad, 55, PLACE.upper(), 12, c["accent"], 700, extra=' letter-spacing="1.5"'))
+    body.append(t(pad, 109, NAME, 46, c["text"], 700))
+    body.append(t(pad, 143, ROLE, 18, c["muted"], 600))
+    body.append(f'<rect x="{pad}" y="163" width="56" height="4" rx="2" fill="{c["accent"]}"/>')
+    for i, line in enumerate(lines):
+        body.append(t(pad, 201 + i * 25, line, 16, c["text"]))
     return svg(w, h, f"{NAME}, {ROLE}. {TAGLINE}", "".join(body))
 
 
@@ -230,7 +233,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     for mode, c in THEMES.items():
         files = {
-            "header": banner(c),
+            "hero": banner(c),
             "stats": highlights(c),
             "experience": experience(c),
             "toolbox": toolbox(c),
