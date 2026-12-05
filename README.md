@@ -21,13 +21,25 @@
 
 ## About
 
-I'm Amanjeet, an engineer who ended up leading engineers. I joined SmartTerra in 2020 as its machine learning engineer, writing forecasting and anomaly-detection models for water networks. Five years later I'm its CTO, but I still write and review code every week, because I make better decisions when I stay close to the code.
+Water utilities lose a big share of treated water before it reaches a tap. My job at [SmartTerra](https://smartterra.io) is to help them find out where it goes.
 
-**I like owning the whole stack.** Most of what I know I learned by building one product end to end: the models, then the APIs and the web and mobile apps around them, then the Kubernetes clusters, data pipelines and observability underneath. That's why I'm comfortable going from a LangGraph agent to a Helm chart to a security audit in the same week.
+I'm the **CTO**. I run an engineering team of up to 10 and own how our software is designed and built: backend, data, ML, web and mobile. I joined in 2020 as an ML engineer, spent three years as a senior engineer leading full-stack work on the core platform, and became CTO in November 2024.
 
-**What I'm into right now:** agentic AI that does real work. I've been building AquaBot, our multi-agent assistant, since the early GPT-4 days, moving it from LangChain to LangGraph, with RAG over live data and Langfuse tracing. I'm also interested in self-hosted MLOps, and in keeping cloud bills and security in check while a platform grows.
+Utilities and their field crews run on our web platform and mobile apps across 12+ cities in India and Southeast Asia. In January 2024 we won the WEF UpLink Zero Water Waste Challenge.
 
-**How I lead:** I set up our team's ways of working (code review, on-call, sprint planning, 1:1s and a career ladder) and kept them light. Two of the engineers I hired have grown into senior and lead roles, and that's the part of the job I'm proudest of.
+**What my team builds:**
+
+- A multi-tenant web platform utilities use to run and analyse their networks
+- Mobile apps for field crews and for consumers
+- AquaBot, an agentic AI assistant: specialist agents that query live network data and documents to answer utilities' questions about their own network
+- Batch and streaming pipelines for smart-meter data, plus leak and pipe risk analytics that create field tasks on their own
+- One deployment that runs on our Azure cloud, a client's cloud or on-prem servers, with confidential computing to protect our models
+
+I'm also our **Information Security Officer**. I took SmartTerra through ISO 27001 certification and now own the programme that keeps us certified.
+
+We're a small team, so I'm still hands-on: I write code alongside the team every week, using AI coding tools like Claude Code and Cursor, and review most of what we ship.
+
+Happy to talk system design, Kubernetes across cloud and on-prem, or putting AI agents into production. [Message me](https://www.linkedin.com/in/amanjeetsahu).
 
 ## What I've built
 
