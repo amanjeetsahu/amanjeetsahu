@@ -21,9 +21,9 @@ THEMES = {
 
 # ---------------------------------------------------------------- content
 NAME = "Amanjeet Sahu"
-ROLE = "CTO · Engineering Leader · AI Platforms"
-TAGLINE = ("I lead engineering teams and build production AI end to end: LLM agents, "
-           "ML platforms, data pipelines and the cloud infrastructure underneath.")
+ROLE = "CTO · Engineering Leader · 0→1 Product Builder"
+TAGLINE = ("I lead engineering teams and build products end to end: web and mobile apps, "
+           "APIs, data pipelines, ML and the cloud infrastructure underneath.")
 PLACE = "Bengaluru, India · SmartTerra"
 
 LINKS = [  # (label, icon, url)
@@ -230,7 +230,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     for mode, c in THEMES.items():
         files = {
-            "banner": banner(c),
+            "header": banner(c),
             "stats": highlights(c),
             "experience": experience(c),
             "toolbox": toolbox(c),

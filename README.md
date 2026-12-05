@@ -1,8 +1,8 @@
 <p>
 <a href="https://www.linkedin.com/in/amanjeetsahu">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Amanjeet Sahu, CTO, engineering leader and AI platforms builder. I lead engineering teams and build production AI end to end: LLM agents, ML platforms, data pipelines and the cloud infrastructure underneath.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" width="100%" alt="Amanjeet Sahu, CTO, engineering leader and 0 to 1 product builder. I lead engineering teams and build products end to end: web and mobile apps, APIs, data pipelines, ML and the cloud infrastructure underneath.">
   </picture>
 </a>
 </p>
